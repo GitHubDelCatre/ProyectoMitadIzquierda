@@ -7,7 +7,10 @@ public class ProjectLeft {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
-        int opcion = 0;
+        Metodos met = new Metodos();
+        int opcion = 0, n = 0;
+        System.out.print("ingrese la dimension: ");
+        n = sc.nextInt();
 
         do {
             System.out.println("\n===== MENU PRINCIPAL =====");
@@ -56,7 +59,10 @@ public class ProjectLeft {
                     break;
 
                 case 6:
-                    System.out.println("Ejecutando opción 6");
+                     objProducto[][] m = new objProducto[n][n];
+                     m = met.llenar(m, sc);
+                     m = met.Buscar(m, n);
+                     met.MostrarMatriz(m);
                     break;
 
                 case 7:
